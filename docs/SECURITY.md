@@ -2,18 +2,37 @@
 
 ## Status
 
-Planned
+Product / Content MVP
 
-Security controls must be reviewed again when prompt assets or publishing workflows are added.
+Security controls must be reviewed again when implementation code, integrations, or deployment configuration are added.
 
-## Requirements
+## Baseline Rules
 
-- Do not commit private customer prompts, proprietary client data, credentials, or `.env` files.
-- Review prompts for data leakage, unsafe instructions, and unclear limitations.
-- Mark prompts with intended use and constraints.
-- Keep evaluation notes separate from private customer results.
-- Avoid claims that prompts are production-ready unless they have been tested and documented.
+- Never commit secrets, API keys, tokens, private credentials, `.env` files, customer exports, or private datasets.
+- Use `.env.example` for placeholder configuration names only.
+- Validate all user input before storage, scoring, AI processing, or external API calls.
+- Do not log personally identifiable information or private customer data.
+- Add authentication and authorization before handling protected business data.
+- Review dependencies and provider integrations before public demos.
 
-## Reporting
+## Product-Specific Risks
 
-Report security concerns privately to the maintainer before public disclosure.
+- Do not include private customer prompts or proprietary client data.
+- Document prompt limitations and intended use.
+- Review prompts for unsafe instructions or data leakage.
+
+## Responsible AI Controls
+
+- Make limitations clear to users.
+- Avoid unsupported accuracy or reliability claims.
+- Provide human handoff or review for sensitive, uncertain, or high-impact workflows.
+- Prefer explainable factors for scores, summaries, and recommendations.
+
+## Security Review Checklist
+
+- [ ] Secret scan completed.
+- [ ] `.env.example` is accurate.
+- [ ] Input validation documented.
+- [ ] Auth and authorization expectations documented.
+- [ ] Logging reviewed for private data exposure.
+- [ ] Responsible AI limitations documented.

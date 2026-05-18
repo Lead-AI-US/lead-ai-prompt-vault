@@ -2,22 +2,32 @@
 
 ## Status
 
-Planned
+Product / Content MVP
 
-## Phase 1: Foundation
+## Phase 1: Product Foundation
 
-- Define prompt template format.
-- Create categories for business workflows.
-- Establish review checklist for safety and usefulness.
+- Confirm target user and first use case.
+- Define data model, environment variables, and security boundaries.
+- Create the first UI or API skeleton.
+- Add test strategy and deployment assumptions.
 
-## Phase 2: MVP
+## Phase 2: MVP Demo
 
-- Add first prompt collections for lead generation and customer support.
-- Add usage examples and adaptation notes.
-- Add versioning conventions.
+- Implement the core workflow: Publish the first prompt collections with examples and adaptation notes.
+- Add realistic sample data and public-safe examples.
+- Add screenshots or a short demo video.
+- Validate the workflow with at least one business scenario.
 
-## Phase 3: Product Expansion
+## Phase 3: Trust And Integrations
 
-- Add searchable documentation site.
-- Add prompt evaluation examples.
-- Add premium packaging and licensing guidance.
+- Add authentication or protected access where needed.
+- Add integration placeholders or provider adapters.
+- Add monitoring, logging, error handling, and abuse controls.
+- Improve responsible AI notes, human review paths, and explainability.
+
+## Phase 4: Product Readiness
+
+- Add automated tests and setup verification.
+- Finalize deployment documentation.
+- Review security and privacy posture.
+- Decide whether status should move to Demo Ready, In Development, or Production Ready.
